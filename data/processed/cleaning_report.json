@@ -1,0 +1,15 @@
+{
+  "funnel": {
+    "raw rows": 425638,
+    "assigned bridge type": 62486,
+    "valid ratings": 62416,
+    "valid build year & geometry": 62414,
+    "age >= 0": 62414,
+    "fresh inspections": 62414
+  },
+  "transition_types": {
+    "det": 57367,
+    "noise": 1180,
+    "repair": 124
+  }
+}

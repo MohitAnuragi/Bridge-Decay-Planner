@@ -1,6 +1,6 @@
 .venv/
 data/raw/
-data/processed/
+data/processed/raw_all.parquet
 outputs/plan/plan_inputs.npz
 __pycache__/
 *.pyc
