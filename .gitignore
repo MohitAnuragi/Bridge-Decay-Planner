@@ -1,0 +1,11 @@
+.venv/
+data/raw/
+data/processed/
+outputs/plan/plan_inputs.npz
+__pycache__/
+*.pyc
+.pytest_cache/
+01_PROJECT_GUIDE.md
+02_ARCHITECTURE.md
+03_IMPLEMENTATION.md
+*.pdf

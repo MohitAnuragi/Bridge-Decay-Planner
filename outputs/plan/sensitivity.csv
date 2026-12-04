@@ -1,0 +1,8 @@
+setting,annual_budget,repair_jump,year_weights,poor_y10_do_nothing,poor_y10_worst_first,poor_y10_optimised,total_cost_plan,total_cost_wf
+budget_x0.5,2500000.0,2,last_only,43.4,13.36,9.51,24971337.52,24938234.3
+budget_x1,5000000.0,2,last_only,43.4,9.05,6.45,49916580.42,49948804.77
+budget_x2,10000000.0,2,last_only,43.4,6.98,3.52,99945766.77,99916257.97
+repair_jump_1,5000000.0,1,last_only,43.4,10.71,9.01,49935252.08,49944059.29
+repair_jump_2,5000000.0,2,last_only,43.4,9.08,6.79,49943850.25,49948804.77
+repair_jump_3,5000000.0,3,last_only,43.4,8.72,6.35,49935855.95,49913717.15
+year_weights_uniform_small,5000000.0,2,uniform_small,43.4,9.05,7.03,49950503.04,49948804.77

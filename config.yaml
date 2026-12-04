@@ -1,0 +1,26 @@
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  out_dir: outputs
+bridge_type:
+  name: "prestressed concrete"
+  material_codes: [5, 6]        # Item 43A codes (5 = prestressed concrete, 6 = prestressed concrete continuous)
+costs:                           # panel-provided (placeholders until panel assigns values)
+  repair_per_m2: 400
+  replace_per_m2: 1500
+  annual_budget: 5000000
+  budget_mode: annual            # annual | cumulative
+model:
+  train_end_year: 2012
+  max_gap_years: 4
+  floor_rating: 3
+  poor_threshold: 4
+  n_bootstrap: 50
+plan:
+  horizon: 10
+  start_year: 2023
+  default_repair_jump: 2
+  year_weights: last_only        # last_only | uniform_small
+  solver_time_limit_s: 300
+  mip_gap: 0.001
+seed: 42

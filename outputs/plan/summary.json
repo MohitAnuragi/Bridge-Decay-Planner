@@ -1,0 +1,9 @@
+{
+  "n_bridges": 3471,
+  "poor_year10_do_nothing": 43.40395895939276,
+  "poor_year10_worst_first": 9.04531083291576,
+  "poor_year10_optimised": 6.445104369808002,
+  "total_cost_plan": 49916580.424704,
+  "total_cost_worst_first": 49948804.77315841,
+  "solver_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+}
