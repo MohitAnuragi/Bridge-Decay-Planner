@@ -131,8 +131,7 @@ See [ASSUMPTIONS.md](ASSUMPTIONS.md) for the complete list of engineering and mo
 │   └── validate.py               # 2013–2022 out-of-time backtest & sqrtm baseline
 ├── data/processed/               # Pre-computed panel, transitions, metadata & fitted model
 ├── docs/
-│   ├── Bridge_Decay_Planner_Case4.pptx  # 12-slide executive case study presentation
-│   └── slides_figures/           # Supporting figures used in the presentation deck
+│   └── Bridge_Decay_Planner_Case4.pptx  # 12-slide executive case study presentation
 ├── notebooks/01_eda.ipynb        # Exploratory data analysis notebook
 ├── outputs/                      # Generated model plots, backtest metrics & 10-year plan
 ├── tests/                        # Pytest unit tests (cleaning, Markov recovery, MILP optimality)
